@@ -1,0 +1,20 @@
+[package]
+name = "zinkyte-crawler"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dashmap = "6"
+reqwest.workspace = true
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+url.workspace = true
+ziktiyine-bus = { path = "../ziktiyine-bus" }
+zinkyte-common = { path = "../zinkyte-common" }
+zinkyte-db = { path = "../zinkyte-db" }
+
+[lints]
+workspace = true
